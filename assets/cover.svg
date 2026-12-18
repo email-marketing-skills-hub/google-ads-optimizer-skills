@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Google Ads Optimizer — Automations.app</title><desc id="desc">Ten skills to audit, measure, and optimize Google Ads.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#fce5f0"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect x="56" y="52" width="1088" height="526" rx="36" fill="#fff" stroke="#f0d1df" stroke-width="2"/>
+<g font-family="Arial, sans-serif" fill="#261c29">
+<text x="106" y="125" font-size="29" font-weight="700">Automations<tspan fill="#cc1f6a">.app</tspan></text>
+<text x="105" y="238" font-size="70" font-weight="700">Google Ads</text><text x="105" y="321" font-size="70" font-weight="700">Optimizer</text>
+<text x="108" y="392" font-size="25" fill="#685968">Audit campaigns. Fix measurement.</text>
+<text x="108" y="426" font-size="25" fill="#685968">Know what to change next.</text>
+<rect x="105" y="475" width="230" height="48" rx="24" fill="#fbe4ef"/>
+<text x="130" y="506" font-size="19" font-weight="700" fill="#981249">10 READ-ONLY SKILLS</text>
+</g>
+<rect x="760" y="151" width="326" height="325" rx="32" fill="#fff7fa" stroke="#f0d1df" stroke-width="2"/>
+<path d="M818 401h220M818 345h220M818 289h220M818 233h220" stroke="#efd4e1" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M828 377 883 336 930 351 986 279 1030 237" fill="none" stroke="#cc1f6a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fff" stroke="#cc1f6a" stroke-width="5"><circle cx="828" cy="377" r="9"/><circle cx="883" cy="336" r="9"/><circle cx="930" cy="351" r="9"/><circle cx="986" cy="279" r="9"/><circle cx="1030" cy="237" r="9"/></g></svg>

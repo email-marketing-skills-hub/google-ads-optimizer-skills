@@ -1,0 +1,3 @@
+interface:
+  display_name: "Google Ads conversion tracking QA"
+  default_prompt: "Use $google-ads-conversion-qa to review my Google Ads data and return evidence-backed recommendations without changing the account."

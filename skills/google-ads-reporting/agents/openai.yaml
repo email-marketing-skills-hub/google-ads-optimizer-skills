@@ -1,0 +1,3 @@
+interface:
+  display_name: "Google Ads read-only reporting"
+  default_prompt: "Use $google-ads-reporting to review my Google Ads data and return evidence-backed recommendations without changing the account."

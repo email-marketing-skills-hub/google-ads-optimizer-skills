@@ -1,0 +1,28 @@
+{
+  "name": "google-ads-optimizer-skills",
+  "displayName": "Google Ads Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "Audit Google Ads campaigns, validate conversion tracking, and prioritize profitable improvements from exports or authorized read-only reports. Includes 10 instruction-only skills.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./assets/icon.svg",
+  "license": "MIT",
+  "keywords": [
+    "Google Ads",
+    "Google Ads optimization",
+    "PPC audit",
+    "search terms",
+    "negative keywords",
+    "conversion tracking",
+    "Performance Max",
+    "Shopping ads",
+    "Smart Bidding",
+    "CPA",
+    "ROAS",
+    "Automations.app"
+  ]
+}
