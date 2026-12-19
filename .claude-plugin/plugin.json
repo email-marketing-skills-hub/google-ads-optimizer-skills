@@ -9,7 +9,7 @@
   },
   "homepage": "https://automations.app/",
   "supportUrl": "https://automations.app/",
-  "icon": "./assets/icon.svg",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "Google Ads",
